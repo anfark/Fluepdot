@@ -400,7 +400,7 @@ static int console_config_panel_layout(int argc, char **argv) {
     
     int panel_count = console_config_panel_layout_args.panel_sizes->count;
 
-    if (panel_count <= 0 || panel_count >= FLIPDOT_MAX_SUPPORTED_PANELS) {
+    if (panel_count <= 0 || panel_count > FLIPDOT_MAX_SUPPORTED_PANELS) {
         printf("Panel count of %d not allowed", panel_count);
         return -1;
     }
