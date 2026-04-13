@@ -58,12 +58,13 @@ USB-to-serial chip in use is a **CP2102N**. Users of linux based operating syste
     screen /dev/ttyUSB0 115200
 
 
-1. Configure the fluepdot panel layout
+1. *Optional*: Configure the fluepdot panel layout
 
    .. code:: bash
 
-    TODO
+    config_panel_layout 25 25 20 20 25
 
+   
 2. *Optional*: Set a hostname
 
    .. code:: bash
