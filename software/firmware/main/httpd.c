@@ -42,7 +42,7 @@ static const httpd_uri_t get_framebuffer = {
 };
 
 static esp_err_t http_api_post_framebuffer(httpd_req_t *req) {
-    ERROR_SHOW(httpd_set_hdr(req));
+    //ERROR_SHOW(httpd_set_hdr(req));
     size_t buf_len = flipdot.width + 1;
     char* buf = calloc(buf_len, sizeof(char));
     if (buf == NULL) { return ESP_ERR_NO_MEM; }
@@ -188,7 +188,7 @@ static const httpd_uri_t get_rendering_mode = {
 };
 
 static esp_err_t http_api_put_rendering_mode(httpd_req_t *req) {
-    ERROR_SHOW(httpd_set_hdr(req));
+    //ERROR_SHOW(httpd_set_hdr(req));
     size_t received_bytes = 0;
     char* buf;
     esp_err_t error = ESP_OK;
@@ -267,7 +267,7 @@ static const httpd_uri_t get_rendering_timings = {
 };
 
 esp_err_t http_api_post_rendering_timings(httpd_req_t *req) {
-    ERROR_SHOW(httpd_set_hdr(req));
+    //ERROR_SHOW(httpd_set_hdr(req));
     char buf[19];
 
     for (int x=0; x<flipdot.width; x++) {
@@ -323,7 +323,7 @@ static const httpd_uri_t get_fonts = {
 };
 
 static esp_err_t http_api_post_framebuffer_text(httpd_req_t *req) {
-    ERROR_SHOW(httpd_set_hdr(req));
+    //ERROR_SHOW(httpd_set_hdr(req));
     // receive posted text
     size_t received_bytes = 0;
     esp_err_t error = ESP_OK;
